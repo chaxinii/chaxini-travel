@@ -1,0 +1,96 @@
+{
+  "cities": [
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "start": "2027-02-03",
+      "end": "2027-02-06",
+      "center": [
+        52.514,
+        13.39
+      ],
+      "zoom": 12,
+      "bounds": [
+        [
+          52.32,
+          13.17
+        ],
+        [
+          52.67,
+          13.72
+        ]
+      ],
+      "arrival": "berlin-airport",
+      "departure": "berlin-station"
+    },
+    {
+      "id": "bremen",
+      "name": "Bremen",
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "center": [
+        53.079,
+        8.807
+      ],
+      "zoom": 14,
+      "bounds": [
+        [
+          53.015,
+          8.69
+        ],
+        [
+          53.19,
+          8.96
+        ]
+      ],
+      "arrival": "bremen-station",
+      "departure": "bremen-station"
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "start": "2027-02-07",
+      "end": "2027-02-11",
+      "center": [
+        52.374,
+        4.89
+      ],
+      "zoom": 13,
+      "bounds": [
+        [
+          52.29,
+          4.73
+        ],
+        [
+          52.46,
+          5.02
+        ]
+      ],
+      "arrival": "amsterdam-station",
+      "departure": "amsterdam-station"
+    },
+    {
+      "id": "koln",
+      "name": "Köln",
+      "start": "2027-02-11",
+      "end": "2027-02-13",
+      "center": [
+        50.94,
+        6.96
+      ],
+      "zoom": 12,
+      "bounds": [
+        [
+          50.8,
+          6.79
+        ],
+        [
+          51.09,
+          7.25
+        ]
+      ],
+      "arrival": "koln-station",
+      "departure": "koln-airport"
+    }
+  ]
+}

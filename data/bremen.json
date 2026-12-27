@@ -1,0 +1,22 @@
+[
+  {
+    "id": "bremen-hotel",
+    "name": "Kangarooms – Schlachte Weserpromenade",
+    "category": "hotel",
+    "lat": 53.0776782,
+    "lon": 8.8005497,
+    "google_maps_url": "https://maps.app.goo.gl/sa7vAdXExjWZBjGC9",
+    "address": "Schlachte 30a, 28195 Bremen",
+    "website": "https://kangarooms.de/impressum",
+    "source": "Otelin resmi web sitesi"
+  },
+  {
+    "id": "bremen-station",
+    "name": "Bremen Hauptbahnhof",
+    "category": "station",
+    "lat": 53.0832048,
+    "lon": 8.8136068,
+    "google_maps_url": "https://maps.app.goo.gl/XLihR5UFqCaStfcR8",
+    "role": "both"
+  }
+]

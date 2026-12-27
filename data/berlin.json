@@ -1,0 +1,31 @@
+[
+  {
+    "id": "berlin-hotel",
+    "name": "MEININGER Hotel Berlin Mitte Humboldthaus",
+    "category": "hotel",
+    "lat": 52.5249422,
+    "lon": 13.3921389,
+    "google_maps_url": "https://maps.app.goo.gl/Y2VXbhAqd1B9ULfv5",
+    "address": "Oranienburger Straße 67/68, 10117 Berlin",
+    "website": "https://www.meininger-hotels.com/de/hotels/berlin/hotel-berlin-mitte/",
+    "source": "Otelin resmi web sitesi"
+  },
+  {
+    "id": "berlin-airport",
+    "name": "Berlin Brandenburg Havalimanı",
+    "category": "airport",
+    "lat": 52.3649645,
+    "lon": 13.5010472,
+    "google_maps_url": "https://maps.app.goo.gl/PePP3FbuFSB2C8PB9",
+    "role": "arrival"
+  },
+  {
+    "id": "berlin-station",
+    "name": "Berlin Südkreuz",
+    "category": "station",
+    "lat": 52.4757535,
+    "lon": 13.3654391,
+    "google_maps_url": "https://maps.app.goo.gl/u6DJw6wxJUmR5mhBA",
+    "role": "departure"
+  }
+]

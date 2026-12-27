@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Chaxini Travel">
+<title>Chaxini Travel</title>
+<link rel="icon" href="icons/favicon.ico">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="vendor/leaflet/leaflet.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main id="app">
+  <div id="map" aria-label="Seçili şehir haritası"></div>
+  <div class="top-panel" id="topPanel">
+    <header class="header"><h1>chaxini <span>travel</span></h1><button class="icon-btn" id="installBtn" title="Uygulamayı yükle" hidden>＋</button><button class="icon-btn" id="collapseBtn" aria-expanded="true" title="Filtreleri küçült">⌃</button></header>
+    <div class="selectors">
+      <label>Şehir<select id="citySelect" aria-label="Şehir"></select></label>
+      <label>Tarih<select id="daySelect" aria-label="Tarih"></select></label>
+    </div>
+    <div id="filters" class="filters" aria-label="Kategori filtreleri"></div>
+  </div>
+  <div class="map-actions">
+    <button id="resetView" title="Şehir merkezine dön" aria-label="Şehir merkezine dön">⌂</button>
+    <button id="locateBtn" title="Konumumu göster" aria-label="Konumumu göster">◎</button>
+    <button id="clearRoute" title="Rotayı temizle" aria-label="Rotayı temizle" hidden>×</button>
+  </div>
+  <button id="mapError" class="map-error" hidden>Harita yüklenemedi · Yenile</button>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <section class="travel-panel" id="travelPanel">
+    <button class="travel-toggle" id="travelToggle" aria-expanded="false"><span id="travelTitle">Gezi bilgileri</span><span id="travelArrow">⌃</span></button>
+    <div id="travelDetails" class="travel-details" hidden></div>
+  </section>
+  <div class="modal-backdrop" id="detailBackdrop" hidden>
+    <section class="detail" role="dialog" aria-modal="true" aria-labelledby="placeTitle">
+      <div class="drag-handle"></div>
+      <div class="detail-head"><div><p class="eyebrow" id="placeCategory"></p><h2 id="placeTitle"></h2></div><button id="closeDetail" class="icon-btn" title="Kapat" aria-label="Kapat">×</button></div>
+      <div id="detailContent"></div>
+    </section>
+  </div>
+  <div id="installHelp" class="modal-backdrop" hidden><section class="detail"><div class="detail-head"><h2>Telefona ekle</h2><button class="icon-btn" id="closeInstall" aria-label="Kapat">×</button></div><p>Safari: Paylaş → Ana Ekrana Ekle.</p><p>Chrome: Menü → Ana ekrana ekle / Uygulamayı yükle.</p><p>Siteyi HTTPS üzerinden aç.</p></section></div>
+</main>
+</body>
+</html>

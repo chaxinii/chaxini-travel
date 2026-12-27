@@ -1,0 +1,22 @@
+[
+  {
+    "id": "amsterdam-hotel",
+    "name": "Hotel Hortus",
+    "category": "hotel",
+    "lat": 52.3667472,
+    "lon": 4.9091857,
+    "google_maps_url": "https://maps.app.goo.gl/fsryYcyQXXeU9PdW8",
+    "address": "Plantage Parklaan 8, 1018 SR Amsterdam",
+    "website": "https://www.hotelhortus.nl/",
+    "source": "Otelin resmi web sitesi"
+  },
+  {
+    "id": "amsterdam-station",
+    "name": "Amsterdam Sloterdijk",
+    "category": "station",
+    "lat": 52.3890262,
+    "lon": 4.8382533,
+    "google_maps_url": "https://maps.app.goo.gl/jBBhznmvzagZUTsN7",
+    "role": "both"
+  }
+]
