@@ -4,14 +4,16 @@ const CATEGORIES = {
   breakfast:{name:"Kahvaltı",color:"#db8a36",glyph:"☀"},
   cafe:{name:"Kafe",color:"#b28b36",glyph:"☕"},
   restaurant:{name:"Restoran",color:"#ce6550",glyph:"♨"},
-  historical:{name:"Tarihi",color:"#815c49",glyph:"▥"},
+  market:{name:"Market",color:"#d86baf",glyph:"🛒"},
+  doner:{name:"Döner",color:"#88563b",glyph:"🥙"},
+  historical:{name:"Tarihi",color:"#737b83",glyph:"▥"},
   personal:{name:"Kişisel",color:"#577db8",glyph:"★"},
   hotel:{name:"Otel",color:"#263b35",glyph:"⌂"},
   station:{name:"Tren istasyonu",color:"#525f72",glyph:"▣"},
   airport:{name:"Havalimanı",color:"#525f72",glyph:"✈"}
 };
 const fixed = new Set(["hotel","station","airport"]);
-const FILTERS = ["breakfast","cafe","restaurant","historical","personal"];
+const FILTERS = ["breakfast","cafe","restaurant","market","doner","historical","personal"];
 const state = {cities:[],points:{},city:null,day:null,filter:"all",selected:null,position:null,route:null,routeResult:null,watch:null,request:0};
 const STORAGE_KEY = "chaxini-travel.visited.v1";
 let visited;
