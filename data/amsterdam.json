@@ -18,5 +18,264 @@
     "lon": 4.8382533,
     "google_maps_url": "https://maps.app.goo.gl/jBBhznmvzagZUTsN7",
     "role": "both"
+  },
+  {
+    "id": "amsterdam-maps-001",
+    "name": "National Maritime Museum",
+    "category": "historical",
+    "lat": 52.3715579,
+    "lon": 4.9143762,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3715579%2C4.9143762",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "amsterdam-maps-002",
+    "name": "Westerkerk",
+    "category": "historical",
+    "lat": 52.3745315,
+    "lon": 4.8835481,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3745315%2C4.8835481",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "amsterdam-maps-003",
+    "name": "Anne Frank'ın Evi",
+    "category": "historical",
+    "lat": 52.3752182,
+    "lon": 4.8839765,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3752182%2C4.8839765",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "amsterdam-maps-004",
+    "name": "Fabel Friet Runstraat",
+    "category": "restaurant",
+    "lat": 52.3688273,
+    "lon": 4.8840617,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3688273%2C4.8840617",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "amsterdam-maps-005",
+    "name": "Oosterpark",
+    "category": "personal",
+    "lat": 52.3600823,
+    "lon": 4.9204907,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3600823%2C4.9204907",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Oosterpark, 1012 AA Amsterdam, Hollanda",
+    "opening_hours": "24 saat açık"
+  },
+  {
+    "id": "amsterdam-maps-006",
+    "name": "Rembrandtplein",
+    "category": "historical",
+    "lat": 52.3658559,
+    "lon": 4.8969394,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3658559%2C4.8969394",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "amsterdam-maps-007",
+    "name": "De Predetarier",
+    "category": "breakfast",
+    "lat": 52.35635,
+    "lon": 4.89535,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.35635%2C4.89535",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "amsterdam-maps-008",
+    "name": "Zero Zero",
+    "category": "restaurant",
+    "lat": 52.3650841,
+    "lon": 4.8902906,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3650841%2C4.8902906",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Nieuwe Spiegelstraat 3A, 1017 DB Amsterdam, Hollanda"
+  },
+  {
+    "id": "amsterdam-maps-009",
+    "name": "Craft Coffee & Pastry Amsterdam",
+    "category": "cafe",
+    "lat": 52.356152,
+    "lon": 4.8934824,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.356152%2C4.8934824",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "amsterdam-maps-010",
+    "name": "The Butcher",
+    "category": "restaurant",
+    "lat": 52.3554837,
+    "lon": 4.8923082,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3554837%2C4.8923082",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Albert Cuypstraat 129, 1072 CS Amsterdam, Hollanda"
+  },
+  {
+    "id": "amsterdam-maps-012",
+    "name": "Verzetsmonument (De Nieuwe Ooster)",
+    "category": "historical",
+    "lat": 52.3427898,
+    "lon": 4.940079,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3427898%2C4.940079",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Watergraafsmeer, 1097 GA Amsterdam, Hollanda",
+    "opening_hours": "24 saat açık"
+  },
+  {
+    "id": "amsterdam-maps-013",
+    "name": "Monument Dr. Samuel Sarphati",
+    "category": "historical",
+    "lat": 52.3544795,
+    "lon": 4.8955376,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3544795%2C4.8955376",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Sarphatipark 37I, 1073 CP Amsterdam, Hollanda"
+  },
+  {
+    "id": "amsterdam-maps-015",
+    "name": "POP MART",
+    "category": "personal",
+    "lat": 52.3741178,
+    "lon": 4.8933265,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3741178%2C4.8933265",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Nieuwendijk 219, 1012 MH Amsterdam, Hollanda"
+  },
+  {
+    "id": "amsterdam-maps-017",
+    "name": "Henk Comics",
+    "category": "personal",
+    "lat": 52.373983,
+    "lon": 4.9003205,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.373983%2C4.9003205",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Zeedijk 101, 1012 AT Amsterdam, Hollanda",
+    "opening_hours": "Pzt–Per ve Cmt 11:00–19:00; Paz 12:00–18:00"
+  },
+  {
+    "id": "amsterdam-maps-019",
+    "name": "Game Over?",
+    "category": "personal",
+    "lat": 52.3773697,
+    "lon": 4.8972555,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3773697%2C4.8972555",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Hasselaerssteeg 12, 1012 MB Amsterdam, Hollanda"
+  },
+  {
+    "id": "amsterdam-maps-020",
+    "name": "De Utrecht",
+    "category": "historical",
+    "lat": 52.3762043,
+    "lon": 4.8967988,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3762043%2C4.8967988",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Damrak 28, 1012 LJ Amsterdam, Hollanda"
+  },
+  {
+    "id": "amsterdam-maps-021",
+    "name": "Dutch Pancake Masters",
+    "category": "breakfast",
+    "lat": 52.3756679,
+    "lon": 4.8958434,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3756679%2C4.8958434",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "amsterdam-maps-022",
+    "name": "Café Bigshots",
+    "category": "restaurant",
+    "lat": 52.3749828,
+    "lon": 4.8922251,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3749828%2C4.8922251",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Nieuwezijds Voorburgwal 89, 1012 RE Amsterdam, Hollanda"
+  },
+  {
+    "id": "amsterdam-maps-023",
+    "name": "Belushi's",
+    "category": "restaurant",
+    "lat": 52.373999,
+    "lon": 4.8962872,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.373999%2C4.8962872",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Warmoesstraat 129, 1012 JA Amsterdam, Hollanda",
+    "opening_hours": "Paz–Per 10:30–03:00; Cum–Cmt 10:30–04:00"
+  },
+  {
+    "id": "amsterdam-maps-024",
+    "name": "American Sportstore",
+    "category": "personal",
+    "lat": 52.3763684,
+    "lon": 4.8962919,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3763684%2C4.8962919",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Nieuwendijk 111, 1012 MD Amsterdam, Hollanda",
+    "opening_hours": "Pzt–Cum 10:30–19:00; Cmt 10:30–20:00; Paz 12:00–18:00"
+  },
+  {
+    "id": "amsterdam-maps-025",
+    "name": "Stokkenbar",
+    "category": "restaurant",
+    "lat": 52.3706957,
+    "lon": 4.8914556,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3706957%2C4.8914556",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Sint Luciënsteeg 3, 1012 PM Amsterdam, Hollanda"
+  },
+  {
+    "id": "amsterdam-maps-026",
+    "name": "The LEGO® Store Amsterdam",
+    "category": "personal",
+    "lat": 52.3709032,
+    "lon": 4.8919087,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3709032%2C4.8919087",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Kalverstraat 57, 1012 NZ Amsterdam, Hollanda",
+    "opening_hours": "Pzt 11:00–20:00; Sal–Çar ve Cmt 10:00–20:00; Per 10:00–17:00; Paz 11:30–18:30"
+  },
+  {
+    "id": "amsterdam-maps-027",
+    "name": "Jungle Burger",
+    "category": "restaurant",
+    "lat": 52.3704692,
+    "lon": 4.89196,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3704692%2C4.89196",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Wijde Kapelsteeg 6, 1012 NS Amsterdam, Hollanda"
+  },
+  {
+    "id": "amsterdam-maps-029",
+    "name": "Kikkie van de Prinsensluis",
+    "category": "restaurant",
+    "lat": 52.3780662,
+    "lon": 4.8866009,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3780662%2C4.8866009",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Prinsenstraat 30-H, 1015 DD Amsterdam, Hollanda",
+    "opening_hours": "Pzt–Çar 10:00–00:00; Per 10:00–22:00; Cmt 10:00–02:00; Paz 10:00–23:00"
+  },
+  {
+    "id": "amsterdam-maps-031",
+    "name": "BagelBoy Weteringschans",
+    "category": "breakfast",
+    "lat": 52.3613737,
+    "lon": 4.8865724,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3613737%2C4.8865724",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Weteringschans 79A, 1017 RX Amsterdam, Hollanda",
+    "opening_hours": "Paz–Per 09:00–15:00; Cmt 09:00–16:00"
+  },
+  {
+    "id": "amsterdam-maps-040",
+    "name": "Negen Straatjes",
+    "category": "personal",
+    "lat": 52.3703824,
+    "lon": 4.88606,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.3703824%2C4.88606",
+    "source": "Google Maps (27.12.2026)"
   }
 ]

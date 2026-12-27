@@ -27,5 +27,284 @@
     "lon": 7.139732,
     "google_maps_url": "https://maps.app.goo.gl/YbjdgPnAsJyiwzg67",
     "role": "departure"
+  },
+  {
+    "id": "koln-maps-001",
+    "name": "Friedhof Melaten, Tor II (alter Haupteingang)",
+    "category": "historical",
+    "lat": 50.9367982,
+    "lon": 6.9188941,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9367982%2C6.9188941",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "koln-maps-002",
+    "name": "Hohe Str.",
+    "category": "personal",
+    "lat": 50.937105,
+    "lon": 6.9562617,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.937105%2C6.9562617",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "koln-maps-003",
+    "name": "Diaz und Ranz GmbH",
+    "category": "personal",
+    "lat": 50.9318979,
+    "lon": 6.9644553,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9318979%2C6.9644553",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Am Schokoladenmuseum 1a, 50678 Köln, Almanya"
+  },
+  {
+    "id": "koln-maps-004",
+    "name": "XIAO Köln",
+    "category": "restaurant",
+    "lat": 50.9352442,
+    "lon": 6.9397837,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9352442%2C6.9397837",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Habsburgerring 2, 50674 Köln, Almanya"
+  },
+  {
+    "id": "koln-maps-005",
+    "name": "Läderach",
+    "category": "personal",
+    "lat": 50.9390039,
+    "lon": 6.9562723,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9390039%2C6.9562723",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Hohe Str. 117-119, 50667 Köln, Almanya",
+    "opening_hours": "Pzt–Cmt 10:00–19:00; Paz kapalı"
+  },
+  {
+    "id": "koln-maps-006",
+    "name": "Chocolaterie Jan von Werth e.K.",
+    "category": "personal",
+    "lat": 50.93874,
+    "lon": 6.96053,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.93874%2C6.96053",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Alter Markt 46-48, 50667 Köln, Almanya",
+    "opening_hours": "Pzt 11:00–16:00; Sal kapalı; Çar–Cmt 11:00–18:00; Paz 11:30–18:00"
+  },
+  {
+    "id": "koln-maps-007",
+    "name": "Motorworld",
+    "category": "personal",
+    "lat": 50.9814628,
+    "lon": 6.8990888,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9814628%2C6.8990888",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Butzweilerstraße 35-39, 50829 Köln, Almanya"
+  },
+  {
+    "id": "koln-maps-008",
+    "name": "Schokoladenmuseum",
+    "category": "historical",
+    "lat": 50.9318979,
+    "lon": 6.9644553,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9318979%2C6.9644553",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Am Schokoladenmuseum 1a, 50678 Köln, Almanya",
+    "opening_hours": "Her gün 10:00–18:00"
+  },
+  {
+    "id": "koln-maps-009",
+    "name": "Deutsches Sport & Olympia Museum",
+    "category": "personal",
+    "lat": 50.9311409,
+    "lon": 6.964632,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9311409%2C6.964632",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "koln-maps-010",
+    "name": "REWE To Go",
+    "category": "market",
+    "lat": 50.9431608,
+    "lon": 6.9592012,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9431608%2C6.9592012",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "koln-maps-011",
+    "name": "REWE Richrath",
+    "category": "market",
+    "lat": 50.9388793,
+    "lon": 6.950779,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9388793%2C6.950779",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "koln-maps-012",
+    "name": "Nhas City Chicken",
+    "category": "restaurant",
+    "lat": 50.9389862,
+    "lon": 6.9521314,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9389862%2C6.9521314",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Breite Str. 29, 50667 Köln, Almanya",
+    "opening_hours": "Paz–Çar 11:00–01:00; Cmt 11:00–02:00"
+  },
+  {
+    "id": "koln-maps-013",
+    "name": "bona'me Köln-Deutz",
+    "category": "restaurant",
+    "lat": 50.9371416,
+    "lon": 6.9693597,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9371416%2C6.9693597",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Kennedypl. 2, 50679 Köln, Almanya",
+    "opening_hours": "Pzt–Çar 11:00–22:30; Cmt 10:00–23:30; Paz 10:00–22:00"
+  },
+  {
+    "id": "koln-maps-016",
+    "name": "Café Reichard",
+    "category": "cafe",
+    "lat": 50.9411688,
+    "lon": 6.9557749,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9411688%2C6.9557749",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Unter Fettenhennen 11, 50667 Köln, Almanya",
+    "opening_hours": "Her gün 08:30–19:00"
+  },
+  {
+    "id": "koln-maps-017",
+    "name": "Five Guys Burgers and Fries Köln Dom",
+    "category": "restaurant",
+    "lat": 50.9401884,
+    "lon": 6.9558881,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9401884%2C6.9558881",
+    "source": "Google Maps (27.12.2026)",
+    "address": "An d. Rechtschule 3, 50667 Köln, Almanya"
+  },
+  {
+    "id": "koln-maps-018",
+    "name": "Kebapland",
+    "category": "doner",
+    "lat": 50.9507994,
+    "lon": 6.915503,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9507994%2C6.915503",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Venloer Str. 385, 50825 Köln, Almanya",
+    "opening_hours": "Paz–Çar 11:30–01:00; Cmt 11:30–03:00"
+  },
+  {
+    "id": "koln-maps-019",
+    "name": "Der Strand im Rheinpark",
+    "category": "personal",
+    "lat": 50.9509102,
+    "lon": 6.9744881,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9509102%2C6.9744881",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Innenstadt, 50679 Köln, Almanya",
+    "opening_hours": "24 saat açık"
+  },
+  {
+    "id": "koln-maps-020",
+    "name": "Flora und Botanischer Garten Köln",
+    "category": "personal",
+    "lat": 50.9591465,
+    "lon": 6.9723499,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9591465%2C6.9723499",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Alter Stammheimer Weg, 50735 Köln, Almanya",
+    "opening_hours": "Her gün 08:00–17:00"
+  },
+  {
+    "id": "koln-maps-021",
+    "name": "Belgisches Viertel",
+    "category": "personal",
+    "lat": 50.9384616,
+    "lon": 6.9350733,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9384616%2C6.9350733",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "koln-maps-022",
+    "name": "Willi-Ostermann-Brunnen",
+    "category": "historical",
+    "lat": 50.9378202,
+    "lon": 6.9609215,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9378202%2C6.9609215",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Innenstadt, 50667 Köln, Almanya",
+    "opening_hours": "24 saat açık"
+  },
+  {
+    "id": "koln-maps-023",
+    "name": "Dufthaus 4711",
+    "category": "personal",
+    "lat": 50.9384411,
+    "lon": 6.9523676,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9384411%2C6.9523676",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Glockengasse 4, 50667 Köln, Almanya",
+    "opening_hours": "Pzt–Cum 09:30–18:30; Cmt 09:30–18:00; Paz kapalı"
+  },
+  {
+    "id": "koln-maps-024",
+    "name": "Rheinauhafen",
+    "category": "historical",
+    "lat": 50.9292571,
+    "lon": 6.964584,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9292571%2C6.964584",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Innenstadt, Köln, Almanya"
+  },
+  {
+    "id": "koln-maps-025",
+    "name": "Rheinboulevard",
+    "category": "personal",
+    "lat": 50.9384215,
+    "lon": 6.9683425,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9384215%2C6.9683425",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Kennedy-Ufer, 50679 Köln, Almanya",
+    "opening_hours": "24 saat açık"
+  },
+  {
+    "id": "koln-maps-026",
+    "name": "Old Market",
+    "category": "historical",
+    "lat": 50.9384978,
+    "lon": 6.9598922,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9384978%2C6.9598922",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Alter Markt 18, 50667 Köln, Almanya"
+  },
+  {
+    "id": "koln-maps-027",
+    "name": "Heinzelmännchenbrunnen",
+    "category": "historical",
+    "lat": 50.9399807,
+    "lon": 6.9573077,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9399807%2C6.9573077",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Am Hof 12-14, 50667 Köln, Almanya",
+    "opening_hours": "24 saat açık"
+  },
+  {
+    "id": "koln-maps-028",
+    "name": "Rheinpark",
+    "category": "personal",
+    "lat": 50.9495162,
+    "lon": 6.9759754,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9495162%2C6.9759754",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Auenweg Rheinpark, 50679 Köln, Almanya",
+    "opening_hours": "24 saat açık"
+  },
+  {
+    "id": "koln-maps-029",
+    "name": "Hohenzollern Bridge",
+    "category": "historical",
+    "lat": 50.9414357,
+    "lon": 6.9657835,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9414357%2C6.9657835",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Hohenzollernbrücke, Innenstadt, 50679 Köln, Almanya",
+    "opening_hours": "24 saat açık"
   }
 ]

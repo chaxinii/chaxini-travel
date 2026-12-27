@@ -18,5 +18,268 @@
     "lon": 8.8136068,
     "google_maps_url": "https://maps.app.goo.gl/XLihR5UFqCaStfcR8",
     "role": "both"
+  },
+  {
+    "id": "bremen-maps-001",
+    "name": "Loriot-Figur",
+    "category": "historical",
+    "lat": 53.0798154,
+    "lon": 8.8089656,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0798154%2C8.8089656",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "bremen-maps-002",
+    "name": "Cemetery Walle",
+    "category": "historical",
+    "lat": 53.1073397,
+    "lon": 8.7690623,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.1073397%2C8.7690623",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "bremen-maps-003",
+    "name": "Restaurant Parthenon",
+    "category": "restaurant",
+    "lat": 53.108952,
+    "lon": 8.763849,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.108952%2C8.763849",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "bremen-maps-004",
+    "name": "Bremen Chocolade HACHEZ",
+    "category": "personal",
+    "lat": 53.0762292,
+    "lon": 8.8067475,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0762292%2C8.8067475",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "bremen-maps-005",
+    "name": "Mercedes-Benz Bremen - Car Center",
+    "category": "personal",
+    "lat": 53.0814712,
+    "lon": 8.8818067,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0814712%2C8.8818067",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Henri-Dunant-Straße 3, 28329 Bremen, Almanya"
+  },
+  {
+    "id": "bremen-maps-006",
+    "name": "Schuppen Eins",
+    "category": "historical",
+    "lat": 53.0908497,
+    "lon": 8.7748277,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0908497%2C8.7748277",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Konsul-Smidt-Straße 26, 28217 Bremen, Almanya",
+    "opening_hours": "Pzt–Cmt 08:00–19:00; Paz 10:00–19:00"
+  },
+  {
+    "id": "bremen-maps-007",
+    "name": "REWE Niklas Gerlach",
+    "category": "market",
+    "lat": 53.0816781,
+    "lon": 8.8123248,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0816781%2C8.8123248",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Bahnhofspl. 42, 28195 Bremen, Almanya",
+    "opening_hours": "Pzt–Çar ve Cmt 06:00–23:00; Paz kapalı"
+  },
+  {
+    "id": "bremen-maps-008",
+    "name": "Rewe",
+    "category": "market",
+    "lat": 53.0773819,
+    "lon": 8.8045607,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0773819%2C8.8045607",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Obernstraße 44, 28195 Bremen, Almanya",
+    "opening_hours": "Pzt–Çar ve Cmt 07:00–21:00; Paz kapalı"
+  },
+  {
+    "id": "bremen-maps-009",
+    "name": "Döner Lounge Findorff",
+    "category": "doner",
+    "lat": 53.0927337,
+    "lon": 8.8029217,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0927337%2C8.8029217",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "bremen-maps-010",
+    "name": "Döner District",
+    "category": "doner",
+    "lat": 53.0961509,
+    "lon": 8.8403621,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0961509%2C8.8403621",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "bremen-maps-011",
+    "name": "Kismet New Generation",
+    "category": "restaurant",
+    "lat": 53.0779952,
+    "lon": 8.804398,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0779952%2C8.804398",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Papenstraße 1, 28195 Bremen, Almanya"
+  },
+  {
+    "id": "bremen-maps-013",
+    "name": "Yildiz Imbiss",
+    "category": "restaurant",
+    "lat": 53.0739265,
+    "lon": 8.8075345,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0739265%2C8.8075345",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "bremen-maps-015",
+    "name": "Café Knigge",
+    "category": "cafe",
+    "lat": 53.0778849,
+    "lon": 8.8077103,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0778849%2C8.8077103",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Sögestraße 42, 28195 Bremen, Almanya"
+  },
+  {
+    "id": "bremen-maps-017",
+    "name": "Schüttinger Gasthausbrauerei",
+    "category": "restaurant",
+    "lat": 53.0749157,
+    "lon": 8.8066459,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0749157%2C8.8066459",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Hinter dem Schütting 12-13, 28195 Bremen, Almanya"
+  },
+  {
+    "id": "bremen-maps-018",
+    "name": "Fischrestaurant Knurrhahn",
+    "category": "restaurant",
+    "lat": 53.07751,
+    "lon": 8.80911,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.07751%2C8.80911",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Schüsselkorb 32, 28195 Bremen, Almanya"
+  },
+  {
+    "id": "bremen-maps-021",
+    "name": "Wanted Vintage Second- Hand- Store",
+    "category": "personal",
+    "lat": 53.0774141,
+    "lon": 8.8066789,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0774141%2C8.8066789",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Kreyenstraße 1, 28195 Bremen, Almanya",
+    "opening_hours": "Harita kaydında tüm günler kapalı görünüyor; güncel durumu kontrol edin"
+  },
+  {
+    "id": "bremen-maps-022",
+    "name": "Hot Shot Records GmbH & Co. KG",
+    "category": "personal",
+    "lat": 53.0790405,
+    "lon": 8.8064325,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0790405%2C8.8064325",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Knochenhauerstraße 20-25, 28195 Bremen, Almanya",
+    "opening_hours": "Pzt–Cmt 10:00–19:00; Paz kapalı"
+  },
+  {
+    "id": "bremen-maps-023",
+    "name": "TITUS Bremen - Skateshop und Streetwear",
+    "category": "personal",
+    "lat": 53.0730266,
+    "lon": 8.8228389,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0730266%2C8.8228389",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Ostertorsteinweg 1, 28203 Bremen, Almanya",
+    "opening_hours": "Pzt–Cum 11:00–19:00; Cmt 10:00–18:00; Paz kapalı"
+  },
+  {
+    "id": "bremen-maps-024",
+    "name": "Schlachte",
+    "category": "historical",
+    "lat": 53.0782062,
+    "lon": 8.7991467,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0782062%2C8.7991467",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "bremen-maps-025",
+    "name": "Böttcherstraße",
+    "category": "historical",
+    "lat": 53.0750456,
+    "lon": 8.805696,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0750456%2C8.805696",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "bremen-maps-026",
+    "name": "Bremen Cathedral",
+    "category": "historical",
+    "lat": 53.0755426,
+    "lon": 8.8090624,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0755426%2C8.8090624",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Sandstraße 10-12, 28195 Bremen, Almanya",
+    "opening_hours": "Pzt–Sal ve Cmt 10:00–17:00; Çar 10:00–14:00; Paz 11:30–17:00"
+  },
+  {
+    "id": "bremen-maps-027",
+    "name": "Bremen Hole",
+    "category": "historical",
+    "lat": 53.0756401,
+    "lon": 8.8075624,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0756401%2C8.8075624",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Am Markt 20, 28195 Bremen, Almanya",
+    "opening_hours": "24 saat açık"
+  },
+  {
+    "id": "bremen-maps-028",
+    "name": "Bremen Mızıkacıları Heykeli",
+    "category": "historical",
+    "lat": 53.0762353,
+    "lon": 8.8075909,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0762353%2C8.8075909",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Schoppensteel 1, 28195 Bremen, Almanya",
+    "opening_hours": "24 saat açık"
+  },
+  {
+    "id": "bremen-maps-029",
+    "name": "another coffee shop",
+    "category": "cafe",
+    "lat": 53.0624156,
+    "lon": 8.8036145,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0624156%2C8.8036145",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Kornstraße 133, 28201 Bremen, Almanya",
+    "opening_hours": "Paz–Çar ve Cmt 10:00–17:00"
+  },
+  {
+    "id": "bremen-maps-031",
+    "name": "Bürgerpark Bremen",
+    "category": "personal",
+    "lat": 53.0934758,
+    "lon": 8.8262158,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0934758%2C8.8262158",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Bürgerpark, 28209 Bremen, Almanya",
+    "opening_hours": "24 saat açık"
+  },
+  {
+    "id": "bremen-maps-032",
+    "name": "simpleburger Hafenkante | Bremen",
+    "category": "restaurant",
+    "lat": 53.0780574,
+    "lon": 8.7820107,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0780574%2C8.7820107",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Ladestraße 1, 28197 Bremen, Almanya",
+    "opening_hours": "Pzt–Cum 11:30–20:00; Cmt–Paz 12:00–20:00"
   }
 ]

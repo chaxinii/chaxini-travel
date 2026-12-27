@@ -27,5 +27,436 @@
     "lon": 13.3654391,
     "google_maps_url": "https://maps.app.goo.gl/u6DJw6wxJUmR5mhBA",
     "role": "departure"
+  },
+  {
+    "id": "berlin-maps-001",
+    "name": "petit bijou",
+    "category": "cafe",
+    "lat": 52.5226995,
+    "lon": 13.3934748,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5226995%2C13.3934748",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Monbijoustraße 1, 10117 Berlin, Almanya"
+  },
+  {
+    "id": "berlin-maps-002",
+    "name": "Kebab Baba",
+    "category": "doner",
+    "lat": 52.526447,
+    "lon": 13.3880622,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.526447%2C13.3880622",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Linienstraße 133, 10115 Berlin, Almanya",
+    "opening_hours": "Paz–Per 09:00–01:00; Cum–Cmt 09:00–03:00"
+  },
+  {
+    "id": "berlin-maps-003",
+    "name": "HANS IM GLÜCK - BERLIN Friedrichstraße",
+    "category": "restaurant",
+    "lat": 52.5210922,
+    "lon": 13.3883696,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5210922%2C13.3883696",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Friedrichstraße 103, 10117 Berlin, Almanya",
+    "opening_hours": "Paz–Çar 12:00–00:00; Cmt 12:00–01:00"
+  },
+  {
+    "id": "berlin-maps-004",
+    "name": "New Synagogue Berlin - Centrum Judaicum",
+    "category": "historical",
+    "lat": 52.5249168,
+    "lon": 13.3941787,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5249168%2C13.3941787",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "berlin-maps-005",
+    "name": "Cappuccino Grand Café - Mitte",
+    "category": "breakfast",
+    "lat": 52.5266063,
+    "lon": 13.3936742,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5266063%2C13.3936742",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Tucholskystraße 36, 10117 Berlin, Almanya",
+    "opening_hours": "Paz 08:30–19:00; Pzt–Çar 08:00–18:00; Cmt 09:00–19:00"
+  },
+  {
+    "id": "berlin-maps-006",
+    "name": "GRAND BAR - Restaurant | Bar | Lounge | Event-Lokation in Berlin-Mitte",
+    "category": "restaurant",
+    "lat": 52.5250481,
+    "lon": 13.3931837,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5250481%2C13.3931837",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "berlin-maps-007",
+    "name": "L'oui Torcafé",
+    "category": "cafe",
+    "lat": 52.5247071,
+    "lon": 13.3934017,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5247071%2C13.3934017",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Oranienburger Str. 71, 10117 Berlin, Almanya",
+    "opening_hours": "Geçici olarak kapalı"
+  },
+  {
+    "id": "berlin-maps-008",
+    "name": "REWE",
+    "category": "market",
+    "lat": 52.52541,
+    "lon": 13.38883,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.52541%2C13.38883",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "berlin-maps-009",
+    "name": "Five Guys Burgers and Fries Berlin Potsdamer Platz",
+    "category": "restaurant",
+    "lat": 52.50847,
+    "lon": 13.37567,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.50847%2C13.37567",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "berlin-maps-010",
+    "name": "Five Guys",
+    "category": "restaurant",
+    "lat": 52.5209159,
+    "lon": 13.413896,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5209159%2C13.413896",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Alexanderpl. 2, 10178 Berlin, Almanya"
+  },
+  {
+    "id": "berlin-maps-011",
+    "name": "Beethoven-Haydn-Mozart Memorial",
+    "category": "historical",
+    "lat": 52.5137625,
+    "lon": 13.3703462,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5137625%2C13.3703462",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Mitte, 10785 Berlin, Almanya",
+    "opening_hours": "24 saat açık"
+  },
+  {
+    "id": "berlin-maps-012",
+    "name": "Döner Restaurant Berlin Mitte",
+    "category": "doner",
+    "lat": 52.5117229,
+    "lon": 13.3835554,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5117229%2C13.3835554",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Wilhelmstraße 45, 10117 Berlin, Almanya",
+    "opening_hours": "Her gün 10:00–04:00"
+  },
+  {
+    "id": "berlin-maps-013",
+    "name": "Computer Games Museum",
+    "category": "personal",
+    "lat": 52.5174697,
+    "lon": 13.4419545,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5174697%2C13.4419545",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "berlin-maps-014",
+    "name": "The Streets",
+    "category": "personal",
+    "lat": 52.5070878,
+    "lon": 13.3747156,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5070878%2C13.3747156",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Linkstraße 4, 10785 Berlin, Almanya",
+    "opening_hours": "Pzt–Cmt 10:00–19:00; Paz kapalı"
+  },
+  {
+    "id": "berlin-maps-015",
+    "name": "Budapest Bagel Berlin",
+    "category": "breakfast",
+    "lat": 52.5328034,
+    "lon": 13.3978326,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5328034%2C13.3978326",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Elisabethkirchstraße 1, 10115 Berlin, Almanya",
+    "opening_hours": "Pzt–Cum 09:00–15:30; Cmt–Paz 09:00–16:00"
+  },
+  {
+    "id": "berlin-maps-017",
+    "name": "Trabi-Museum",
+    "category": "personal",
+    "lat": 52.507481,
+    "lon": 13.3889097,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.507481%2C13.3889097",
+    "source": "Google Maps; Berlin.de (çalışma saatleri)",
+    "address": "Zimmerstraße 14-15, 10969 Berlin, Almanya",
+    "opening_hours": "Her gün 10:00–17:00"
+  },
+  {
+    "id": "berlin-maps-018",
+    "name": "Classic-Remise Berlin",
+    "category": "personal",
+    "lat": 52.5304296,
+    "lon": 13.3184931,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5304296%2C13.3184931",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Wiebestraße 36–37, 10553 Berlin, Almanya",
+    "opening_hours": "Pzt–Cmt 08:00–20:00; Paz 10:00–20:00"
+  },
+  {
+    "id": "berlin-maps-019",
+    "name": "Samurai Museum Berlin",
+    "category": "personal",
+    "lat": 52.5268094,
+    "lon": 13.3952948,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5268094%2C13.3952948",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Auguststraße 68, 10117 Berlin, Almanya",
+    "opening_hours": "Her gün 10:00–19:00"
+  },
+  {
+    "id": "berlin-maps-021",
+    "name": "With Choc and Charme",
+    "category": "personal",
+    "lat": 52.5319763,
+    "lon": 13.4203292,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5319763%2C13.4203292",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Prenzlauer Allee 23, 10405 Berlin, Almanya",
+    "opening_hours": "Paz–Pzt 12:00–18:00; Sal–Cmt 10:00–18:00"
+  },
+  {
+    "id": "berlin-maps-022",
+    "name": "Winterfeldt Schokoladen",
+    "category": "personal",
+    "lat": 52.4945996,
+    "lon": 13.3541914,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.4945996%2C13.3541914",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Goltzstraße 23, 10781 Berlin, Almanya"
+  },
+  {
+    "id": "berlin-maps-023",
+    "name": "Rausch Schokoladenhaus",
+    "category": "personal",
+    "lat": 52.512053,
+    "lon": 13.3912058,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.512053%2C13.3912058",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Charlottenstraße 60, 10117 Berlin, Almanya",
+    "opening_hours": "Paz 12:00–20:00; Pzt–Çar ve Cmt 10:00–20:00"
+  },
+  {
+    "id": "berlin-maps-024",
+    "name": "Mattea",
+    "category": "breakfast",
+    "lat": 52.4932711,
+    "lon": 13.351966,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.4932711%2C13.351966",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Frankenstraße 13, 10781 Berlin, Almanya",
+    "opening_hours": "Paz–Pzt, Çar ve Cmt 09:00–21:30; Sal 09:00–16:00"
+  },
+  {
+    "id": "berlin-maps-025",
+    "name": "Kreuzberg Merkezi",
+    "category": "personal",
+    "lat": 52.5001315,
+    "lon": 13.4184817,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5001315%2C13.4184817",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Adalbertstraße 96–97, 10999 Berlin, Almanya"
+  },
+  {
+    "id": "berlin-maps-026",
+    "name": "Toy store at the Kaisereiche",
+    "category": "personal",
+    "lat": 52.46845,
+    "lon": 13.33348,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.46845%2C13.33348",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "berlin-maps-027",
+    "name": "The LEGO® Store Berlin",
+    "category": "personal",
+    "lat": 52.5036361,
+    "lon": 13.3387321,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5036361%2C13.3387321",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "berlin-maps-028",
+    "name": "Café La Perle",
+    "category": "cafe",
+    "lat": 52.5131764,
+    "lon": 13.3942108,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5131764%2C13.3942108",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "berlin-maps-029",
+    "name": "YADA YADA \"breakfast club\"",
+    "category": "breakfast",
+    "lat": 52.511763,
+    "lon": 13.4135483,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.511763%2C13.4135483",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Köpenicker Str. 93, 10179 Berlin, Almanya",
+    "opening_hours": "Pzt–Per 08:00–15:00; Cmt 08:00–16:00; Paz 09:00–16:00"
+  },
+  {
+    "id": "berlin-maps-030",
+    "name": "House of Small Wonder",
+    "category": "breakfast",
+    "lat": 52.5264072,
+    "lon": 13.3944188,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5264072%2C13.3944188",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "berlin-maps-031",
+    "name": "K'ups Gemüsekebap",
+    "category": "doner",
+    "lat": 52.5398109,
+    "lon": 13.4113164,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5398109%2C13.4113164",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Kastanienallee 102, 10435 Berlin, Almanya",
+    "opening_hours": "Pzt–Per 11:00–02:00; Cum–Cmt 11:00–03:30; Paz 11:00–01:30"
+  },
+  {
+    "id": "berlin-maps-032",
+    "name": "Pergamon Döner",
+    "category": "doner",
+    "lat": 52.5202996,
+    "lon": 13.3866523,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5202996%2C13.3866523",
+    "source": "Google Maps (27.12.2026)"
+  },
+  {
+    "id": "berlin-maps-035",
+    "name": "Rüyam Gemüse Kebab",
+    "category": "doner",
+    "lat": 52.5405338,
+    "lon": 13.4125814,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5405338%2C13.4125814",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Schönhauser Allee 44A, 10435 Berlin, Almanya",
+    "opening_hours": "Paz–Çar 11:00–00:00; Cmt 11:00–02:00"
+  },
+  {
+    "id": "berlin-maps-036",
+    "name": "Rüyam Gemüse Kebab",
+    "category": "doner",
+    "lat": 52.484503,
+    "lon": 13.3523488,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.484503%2C13.3523488",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Hauptstraße 36, 10827 Berlin, Almanya",
+    "opening_hours": "Paz–Çar ve Cmt 11:00–00:00"
+  },
+  {
+    "id": "berlin-maps-038",
+    "name": "Sachsenhausen Tour Berlin Concentration Camp Memorial Tour",
+    "category": "personal",
+    "lat": 52.5236301,
+    "lon": 13.3919772,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5236301%2C13.3919772",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Tucholskystraße 12, 10117 Berlin, Almanya"
+  },
+  {
+    "id": "berlin-maps-039",
+    "name": "Terörün Topoğrafyası",
+    "category": "historical",
+    "lat": 52.506747,
+    "lon": 13.3837099,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.506747%2C13.3837099",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Niederkirchnerstraße 8, 10963 Berlin, Almanya"
+  },
+  {
+    "id": "berlin-maps-040",
+    "name": "Potsdamer Platz",
+    "category": "historical",
+    "lat": 52.5092312,
+    "lon": 13.3761053,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5092312%2C13.3761053",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Potsdamer Platz, 10785 Berlin, Almanya"
+  },
+  {
+    "id": "berlin-maps-041",
+    "name": "Alexanderplatz",
+    "category": "historical",
+    "lat": 52.5219814,
+    "lon": 13.413306,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5219814%2C13.413306",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Mitte, 10178 Berlin, Almanya"
+  },
+  {
+    "id": "berlin-maps-042",
+    "name": "East Side Gallery",
+    "category": "historical",
+    "lat": 52.5050224,
+    "lon": 13.4396952,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5050224%2C13.4396952",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Mühlenstraße, 10243 Berlin, Almanya"
+  },
+  {
+    "id": "berlin-maps-043",
+    "name": "Müzeler Adası",
+    "category": "historical",
+    "lat": 52.5169328,
+    "lon": 13.4018997,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5169328%2C13.4018997",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Mitte, Berlin, Almanya"
+  },
+  {
+    "id": "berlin-maps-044",
+    "name": "Katledilen Avrupalı Yahudiler Anıtı",
+    "category": "historical",
+    "lat": 52.5139474,
+    "lon": 13.3787127,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5139474%2C13.3787127",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Cora-Berliner-Straße 1, 10117 Berlin, Almanya",
+    "opening_hours": "24 saat açık"
+  },
+  {
+    "id": "berlin-maps-045",
+    "name": "Reichstag",
+    "category": "historical",
+    "lat": 52.5186202,
+    "lon": 13.3761872,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5186202%2C13.3761872",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Platz der Republik 1, 11011 Berlin, Almanya"
+  },
+  {
+    "id": "berlin-maps-048",
+    "name": "HUMANA Secondhand & Vintage",
+    "category": "personal",
+    "lat": 52.5167147,
+    "lon": 13.4542942,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5167147%2C13.4542942",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Frankfurter Tor 3, 10243 Berlin, Almanya",
+    "opening_hours": "Pzt–Cmt 10:00–20:00; Paz kapalı"
+  },
+  {
+    "id": "berlin-maps-050",
+    "name": "Café de Enrico",
+    "category": "cafe",
+    "lat": 52.4808218,
+    "lon": 13.3499152,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.4808218%2C13.3499152",
+    "source": "Google Maps (27.12.2026)",
+    "address": "Fritz-Reuter-Straße 13, 10827 Berlin, Almanya",
+    "opening_hours": "Pzt–Cmt 07:00–18:00; Paz 09:00–18:00"
   }
 ]
